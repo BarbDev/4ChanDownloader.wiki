@@ -8,6 +8,7 @@ The goals are in unordered priority.
 
 - [ ] support OSX
 - [ ] support Windows
+- [ ] minimize executable (use UPX ?)
 
 ## Core
 
