@@ -9,6 +9,7 @@ The goals are in unordered priority.
 - [ ] support OSX
 - [ ] support Windows
 - [ ] minimize executable (use UPX ?)
+- [ ] use PEX files instead of PyInstaller ?
 
 ## Core
 
